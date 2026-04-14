@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blog-django-and-react"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "cloudinary>=1.44.1",
+    "django>=6.0.4",
+    "django-cloudinary-storage>=0.3.0",
+    "django-cors-headers>=4.9.0",
+    "djangorestframework>=3.17.1",
+    "djangorestframework-simplejwt>=5.5.1",
+    "pillow>=12.2.0",
+    "psycopg2-binary>=2.9.11",
+    "python-decouple>=3.8",
+]
